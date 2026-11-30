@@ -2,7 +2,7 @@
 
 Calendário interativo das competições de futebol feminino no Brasil, de clubes e da Seleção, de 2025 a 2027. Uso interno da equipe FSports.
 
-**Acesse:** https://fsportsag.github.io/calendario-feminino/
+**Acesse:** https://fsports-ag.github.io/calendario-feminino/
 
 O acesso é protegido por senha. Integrantes da equipe recebem a senha da coordenação, separadamente do link.
 
